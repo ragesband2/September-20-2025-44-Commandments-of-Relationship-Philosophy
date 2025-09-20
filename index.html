@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>44 Commandments of Relationship Philosophy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            background: linear-gradient(45deg, #ff6b9d, #c44569);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(255, 107, 157, 0.3);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            background: rgba(255, 255, 255, 0.1);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: sticky;
+            top: 0;
+        }
+
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: scale(1.01);
+            transition: all 0.3s ease;
+        }
+
+        .link-cell {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-title {
+            display: inline-block;
+            padding: 8px 12px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            word-break: break-word;
+        }
+
+        .link-cell:hover .link-title {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(5px);
+        }
+
+        /* Color variations */
+        .color-1 { color: #ff6b9d; }
+        .color-2 { color: #4ecdc4; }
+        .color-3 { color: #45b7d8; }
+        .color-4 { color: #96ceb4; }
+        .color-5 { color: #ffeaa7; }
+        .color-6 { color: #dda0dd; }
+        .color-7 { color: #98d8c8; }
+        .color-8 { color: #feca57; }
+        .color-9 { color: #ff9ff3; }
+        .color-10 { color: #54a0ff; }
+
+        /* Glow Effect Animation */
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px currentColor; }
+            50% { box-shadow: 0 0 20px currentColor, 0 0 30px currentColor; }
+            100% { box-shadow: 0 0 5px currentColor; }
+        }
+
+        .glow-active {
+            animation: glow 2s infinite;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            th, td { padding: 10px 12px; }
+            .link-title { font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>44 Commandments of Relationship Philosophy</h1>
+        
+        <div class="table-container">
+            <table id="relationshipTable">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Table rows will be populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        // List of all 44 links
+        const links = [
+            "https://ragesband2.github.io/September-20-2025-Relationship-Philosophy-Experiences/",
+            "https://ragesband2.github.io/September-20-2025-Relasyong-Estilo-Open-vs-Closed/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Styles-Comparison/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-at-Pag-ibig-Open-vs-Closed-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Pagbabago-sa-Relasyong-Romantiko/",
+            "https://ragesband2.github.io/September-20-2025-Reasons-for-Preferring-Open-Relationships-Over-Closed-Ones/",
+            "https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Relasyong-Pagbukas-vs-Relasyong-Sarado/",
+            "https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Era-Comparison/",
+            "https://ragesband2.github.io/September-20-2025-Pagkakaiba-ng-Open-Relationship-at-Closed-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Relationship-Era-Analysis/",
+            "https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-2/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Mga-Utos/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian/",
+            "https://ragesband2.github.io/September-20-2025-Pagbabago-sa-Relasyon-Dynamics/",
+            "https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-Reasons-for-Open-Relationships/",
+            "https://ragesband2.github.io/September-20-2025-Relasyong-Pagbukod-vs-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Relationship-Style-Comparison/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Rason-Bakit-Gusto-Ko-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-2/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Eras-Comparison/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Estilo-ng-Relasyon-Monogamy-hanggang-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-3/",
+            "https://ragesband2.github.io/September-20-2025-Ang-Rason-Bakit-Gusto-Ko-Na-Pumasok-sa-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-3/",
+            "https://ragesband2.github.io/September-20-2025-Pagkumpara-ng-mga-Relasyon-Era/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Uri-ng-Relasyon-Isang-Pagkukumpara/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-4/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Dahilan-Bakit-Gusto-Ko-Na-sa-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Dahilan-Bakit-Hindi-Na-Gusto-sa-Tradisyonal-na-Relasyon/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Uri-ng-Relasyon-Isang-Personal-na-Pagbabalik-tanaw/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Rason-para-sa-Pagbabago-ng-Relasyon-Era/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Razon-para-sa-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Pagkumpara-ng-mga-Relasyon-Era-2/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Eras-at-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Dahilan-para-sa-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Ang-Rason-Bakit-Gusto-Ko-na-sa-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Mag-ina-minasaker-sa-Caloocan/",
+            "https://ragesband2.github.io/September-20-2025-Mag-ina-minasaker-sa-Caloocan-2/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Monogamy-vs-Open-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Relasyon-Open-vs-Closed-Relationship/",
+            "https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship-2/",
+            "https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship-3/"
+        ];
+
+        // Generate random title based on URL
+        function generateTitle(url) {
+            const urlObj = new URL(url);
+            const pathParts = urlObj.pathname.split('/');
+            
+            // Extract meaningful parts from the URL
+            const lastPart = pathParts[pathParts.length - 2];
+            const words = lastPart.replace(/-/g, ' ').split(' ');
+            
+            // Capitalize first letters
+            return words.map(word => 
+                word.charAt(0).toUpperCase() + word.slice(1)
+            ).join(' ');
+        }
+
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speak(text) {
+            if (synth.speaking) {
+                synth.cancel(); // Cancel any ongoing speech
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Random voice selection
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                utterance.voice = voices[Math.floor(Math.random() * voices.length)];
+            }
+            
+            // Random pitch and rate for variation
+            utterance.pitch = 0.8 + Math.random() * 0.4;
+            utterance.rate = 0.9 + Math.random() * 0.2;
+            
+            synth.speak(utterance);
+        }
+
+        // Populate table
+        const tbody = document.querySelector('#relationshipTable tbody');
+        
+        links.forEach((url, index) => {
+            const row = document.createElement('tr');
+            
+            // Title cell
+            const titleCell = document.createElement('td');
+            const titleText = generateTitle(url);
+            const titleElement = document.createElement('span');
+            titleElement.className = `link-title color-${(index % 10) + 1}`;
+            titleElement.textContent = titleText;
+            titleCell.appendChild(titleElement);
+            
+            // Link cell
+            const linkCell = document.createElement('td');
+            linkCell.className = 'link-cell';
+            linkCell.innerHTML = `<a href="${url}" target="_blank">${url}</a>`;
+            
+            row.appendChild(titleCell);
+            row.appendChild(linkCell);
+            tbody.appendChild(row);
+        });
+
+        // Add click event listeners
+        document.querySelectorAll('.link-cell').forEach(cell => {
+            cell.addEventListener('click', function(e) {
+                e.preventDefault(); // Prevent default link behavior
+                
+                const titleElement = this.previousElementSibling.querySelector('.link-title');
+                
+                // Remove existing glow effect
+                document.querySelectorAll('.glow-active').forEach(el => {
+                    el.classList.remove('glow-active');
+                });
+                
+                // Add glow effect to clicked element
+                titleElement.classList.add('glow-active');
+                
+                // Change color randomly
+                const colorClasses = ['color-1', 'color-2', 'color-3', 'color-4', 'color-5', 'color-6', 'color-7', 'color-8', 'color-9', 'color-10'];
+                colorClasses.forEach(cls => titleElement.classList.remove(cls));
+                titleElement.classList.add(colorClasses[Math.floor(Math.random() * colorClasses.length)]);
+                
+                // Speak the title
+                speak(titleElement.textContent);
+                
+                // Open link in new tab after delay
+                setTimeout(() => {
+                    window.open(this.querySelector('a').href, '_blank');
+                }, 2000); // Wait 2 seconds before opening link
+            });
+        });
+    </script>
+</body>
+</html>
